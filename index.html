@@ -12,8 +12,6 @@
         .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #64748b; }
         @keyframes fadeIn { from { opacity: 0; transform: scale(0.95); } to { opacity: 1; transform: scale(1); } }
         .animate-modal { animation: fadeIn 0.2s ease-out forwards; }
-        
-        /* Asegurar que el scroll táctil sea suave en iOS */
         .overflow-x-auto, .overflow-y-auto { -webkit-overflow-scrolling: touch; }
     </style>
 <script type="importmap">
@@ -26,7 +24,8 @@
 }
 </script>
 </head>
-<body class="bg-slate-900 text-white overflow-x-hidden">
+<body class="bg-slate-900 text-white overflow-x-hidden selection:bg-yellow-400 selection:text-black font-sans">
     <div id="root"></div>
+    <script type="module" src="./main.js"></script>
 </body>
 </html>
