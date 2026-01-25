@@ -26,7 +26,7 @@ const App: React.FC = () => {
                         ELEMENTAL CÓMICS
                     </h1>
                     <p className="text-lg md:text-2xl text-slate-300 font-light max-w-2xl mx-auto">
-                        Descubre la historia de cada elemento. Haz clic en él
+                        Descubre su historia y completa el reto. Haz clic en un elemento
                     </p>
                 </div>
             </header>
